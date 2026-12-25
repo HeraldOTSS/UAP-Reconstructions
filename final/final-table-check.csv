@@ -1,0 +1,180 @@
+table,page,row,label,display,value,tolerance,agrees,source
+1,2,1,821,821,821.0,0.5,True,corrected/correspondence
+1,2,1,821,818,818.0,0.5,True,corrected/correspondence
+1,2,1,821,819,819.0,0.5,True,corrected/correspondence
+1,2,1,821,27.294,27.294,0.0005,True,corrected/correspondence
+1,2,1,821,73.75,73.75259189500743,0.005,True,corrected/correspondence
+1,2,1,821,74.35,74.35043487767837,0.005,True,corrected/correspondence
+1,2,2,881,881,881.0,0.5,True,corrected/correspondence
+1,2,2,881,878,878.0,0.5,True,corrected/correspondence
+1,2,2,881,879,879.0,0.5,True,corrected/correspondence
+1,2,2,881,29.296,29.296,0.0005,True,corrected/correspondence
+1,2,2,881,80.01,80.00789844546861,0.005,True,corrected/correspondence
+1,2,2,881,80.27,80.27285115128535,0.005,True,corrected/correspondence
+1,2,3,941,941,941.0,0.5,True,corrected/correspondence
+1,2,3,941,938,938.0,0.5,True,corrected/correspondence
+1,2,3,941,939,939.0,0.5,True,corrected/correspondence
+1,2,3,941,31.298,31.298,0.0005,True,corrected/correspondence
+1,2,3,941,82.65,82.65067050142446,0.005,True,corrected/correspondence
+1,2,3,941,82.70,82.6976915617675,0.005,True,corrected/correspondence
+2,3,1,Displayed bank,3.501,3.501086419190513,0.0005,True,corrected/pan_comparison
+2,3,1,Displayed bank,0.223,0.2233920490750025,0.0005,True,corrected/pan_comparison
+2,3,1,Displayed bank,0.075,0.0750631200911659,0.0005,True,corrected/pan_comparison
+2,3,2,Bank + pitch,3.487,3.486878947264255,0.0005,True,corrected/pan_comparison
+2,3,2,Bank + pitch,0.358,0.3581551926497657,0.0005,True,corrected/pan_comparison
+2,3,2,Bank + pitch,0.098,0.0977877835762083,0.0005,True,corrected/pan_comparison
+2,3,3,Projected vertical,3.512,3.5120208801767494,0.0005,True,corrected/pan_comparison
+2,3,3,Projected vertical,0.025,0.0248066551041185,0.0005,True,corrected/pan_comparison
+2,3,3,Projected vertical,0.016,0.0161922331779165,0.0005,True,corrected/pan_comparison
+3,5,1,Median strip gap,3.28,3.282843597647563,0.005,True,corrected/edge_comparison
+3,5,1,Median strip gap,1.08,1.0791379957828553,0.005,True,corrected/edge_comparison
+3,5,1,Median strip gap,8.90,8.898080817573458,0.005,True,corrected/edge_comparison
+3,5,2,Attitude symbol to edge,3.32,3.3211223144728805,0.005,True,corrected/edge_comparison
+3,5,2,Attitude symbol to edge,3.05,3.0462189565367384,0.005,True,corrected/edge_comparison
+3,5,2,Attitude symbol to edge,10.49,10.48547602298055,0.005,True,corrected/edge_comparison
+3,5,3,"Fitted line, ±110 px",4.05,4.048882029546457,0.005,True,corrected/edge_comparison
+3,5,3,"Fitted line, ±110 px",0.42,0.4211041072361739,0.005,True,corrected/edge_comparison
+3,5,3,"Fitted line, ±110 px",7.14,7.1441985532580645,0.005,True,corrected/edge_comparison
+3,5,4,"Fitted line, ±90 px",3.70,3.6956268929581206,0.005,True,corrected/edge_comparison
+3,5,4,"Fitted line, ±90 px",0.76,0.7585886239929018,0.005,True,corrected/edge_comparison
+3,5,4,"Fitted line, ±90 px",6.56,6.563508776150812,0.005,True,corrected/edge_comparison
+3,5,5,"Fitted line, ±60 px",0.95,0.953375769077031,0.005,True,corrected/edge_comparison
+3,5,5,"Fitted line, ±60 px",0.93,0.9345004317448402,0.005,True,corrected/edge_comparison
+3,5,5,"Fitted line, ±60 px",5.77,5.765861869935193,0.005,True,corrected/edge_comparison
+3,5,6,Initial bank correction held fixed,3.22,3.2162923317455734,0.005,True,corrected/edge_comparison
+3,5,6,Initial bank correction held fixed,0.95,0.9508739950967816,0.005,True,corrected/edge_comparison
+3,5,6,Initial bank correction held fixed,8.64,8.640750988041844,0.005,True,corrected/edge_comparison
+4,7,1,"Lower texture, bank",3.93,3.9316793830315655,0.005,True,corrected/pan_comparison and correspondence
+4,7,1,"Lower texture, bank",1.12,1.1164095757654309,0.005,True,corrected/pan_comparison and correspondence
+4,7,1,"Lower texture, bank",5.05,5.048088958796996,0.005,True,corrected/pan_comparison and correspondence
+4,7,2,"Lower texture, additive",3.13,3.1338357641405423,0.005,True,corrected/pan_comparison and correspondence
+4,7,2,"Lower texture, additive",1.06,1.060447986597012,0.005,True,corrected/pan_comparison and correspondence
+4,7,2,"Lower texture, additive",4.19,4.194283750737554,0.005,True,corrected/pan_comparison and correspondence
+4,7,3,"Lower texture, projected",3.39,3.387654031967248,0.005,True,corrected/pan_comparison and correspondence
+4,7,3,"Lower texture, projected",0.81,0.8076347487994973,0.005,True,corrected/pan_comparison and correspondence
+4,7,3,"Lower texture, projected",4.20,4.195288780766745,0.005,True,corrected/pan_comparison and correspondence
+4,7,4,"Upper gap, raw",6.26,6.255306550461185,0.005,True,corrected/pan_comparison and correspondence
+4,7,4,"Upper gap, raw",2.64,2.642772055955845,0.005,True,corrected/pan_comparison and correspondence
+4,7,4,"Upper gap, raw",8.90,8.89807860641703,0.005,True,corrected/pan_comparison and correspondence
+5,8,1,Earth radius and observer altitude,6371,6371.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,1,Earth radius and observer altitude,25000,25000.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,2,Initial azimuth and elevation,-53.6,-53.6,0.05,True,joint/model.py constants and smooth1030.txt
+5,8,2,Initial azimuth and elevation,-2,-2.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,3,Target altitude and initial range,20360,20360.44103377914,5.0,True,joint/model.py constants and smooth1030.txt
+5,8,3,Target altitude and initial range,24.34,24.34144254336704,0.005,True,joint/model.py constants and smooth1030.txt
+5,8,4,Target airspeed and air heading,270,270.1209370729191,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,4,Target airspeed and air heading,-66.6,-66.61079720059566,0.05,True,joint/model.py constants and smooth1030.txt
+5,8,5,Flight wind,120,120.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,5,Flight wind,-35,-35.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,6,Cloud shell and advection,15000,15000.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,6,Cloud shell and advection,17,17.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,6,Cloud shell and advection,-65,-65.0,0.5,True,joint/model.py constants and smooth1030.txt
+5,8,7,Observer speed multiplier,0.9743,0.9743296031598844,5e-05,True,joint/model.py constants and smooth1030.txt
+6,9,1,Navy recording,8.90,8.89807860641703,0.005,True,joint/seeds and compare/comparison
+6,9,2,Geometric prediction,13.93,13.92628953264436,0.005,True,joint/seeds and compare/comparison
+6,9,2,Geometric prediction,2.88,2.8761801108994227,0.005,True,joint/seeds and compare/comparison
+6,9,3,First synthetic texture,12.39,12.394772323420936,0.005,True,joint/seeds and compare/comparison
+6,9,3,First synthetic texture,2.81,2.812014311430085,0.005,True,joint/seeds and compare/comparison
+6,9,4,Mean of six texture results,13.53,13.527870575748793,0.005,True,joint/seeds and compare/comparison
+6,9,4,Mean of six texture results,3.21,3.209087552963228,0.005,True,joint/seeds and compare/comparison
+7,10,1,Observed,4.11,4.110067451766085,0.005,True,compare/comparison and joint/scores
+7,10,1,Observed,8.90,8.89807860641703,0.005,True,compare/comparison and joint/scores
+7,10,2,"Full, smooth roll",1.23,1.2332463228620358,0.005,True,compare/comparison and joint/scores
+7,10,2,"Full, smooth roll",3.21,3.209095089017758,0.005,True,compare/comparison and joint/scores
+7,10,2,"Full, smooth roll",2.88,2.8761801108994227,0.005,True,compare/comparison and joint/scores
+7,10,2,"Full, smooth roll",13.93,13.92628953264436,0.005,True,compare/comparison and joint/scores
+7,10,3,"Full, pitch and offset",4.11,4.113706713009739,0.005,True,compare/comparison and joint/scores
+7,10,3,"Full, pitch and offset",0.40,0.4014306269084144,0.005,True,compare/comparison and joint/scores
+7,10,3,"Full, pitch and offset",1.72,1.7221827225450717,0.005,True,compare/comparison and joint/scores
+7,10,3,"Full, pitch and offset",12.16,12.163103477756152,0.005,True,compare/comparison and joint/scores
+7,10,4,"Earlier only, smooth roll",2.72,2.71539487221604,0.005,True,compare/comparison and joint/scores
+7,10,4,"Earlier only, smooth roll",1.89,1.8884855282921225,0.005,True,compare/comparison and joint/scores
+7,10,4,"Earlier only, smooth roll",2.56,2.558003439095248,0.005,True,compare/comparison and joint/scores
+7,10,4,"Earlier only, smooth roll",13.45,13.448607720889967,0.005,True,compare/comparison and joint/scores
+8,11,1,"12,500 ft",12500,12500.0,0.5,True,compare/extra and comparison
+8,11,1,"12,500 ft",27.94,27.936285784672062,0.005,True,compare/extra and comparison
+8,11,1,"12,500 ft",296,296.4872630012028,0.5,True,compare/extra and comparison
+8,11,1,"12,500 ft",1.234,1.234486645530832,0.0005,True,compare/extra and comparison
+8,11,1,"12,500 ft",14.27,14.273577348154504,0.005,True,compare/extra and comparison
+8,11,2,"13,000 ft",13000,13000.0,0.5,True,compare/extra and comparison
+8,11,2,"13,000 ft",27.21,27.20764067402929,0.005,True,compare/extra and comparison
+8,11,2,"13,000 ft",291,290.7844124261932,0.5,True,compare/extra and comparison
+8,11,2,"13,000 ft",1.231,1.231170029104354,0.0005,True,compare/extra and comparison
+8,11,2,"13,000 ft",14.07,14.07173402282946,0.005,True,compare/extra and comparison
+8,11,3,"14,000 ft",14000,14000.0,0.5,True,compare/extra and comparison
+8,11,3,"14,000 ft",25.78,25.783500842451005,0.005,True,compare/extra and comparison
+8,11,3,"14,000 ft",280,280.29262854517384,0.5,True,compare/extra and comparison
+8,11,3,"14,000 ft",1.231,1.2305377585432749,0.0005,True,compare/extra and comparison
+8,11,3,"14,000 ft",13.95,13.954585736439142,0.005,True,compare/extra and comparison
+8,11,4,"15,000 ft",15000,15000.0,0.5,True,compare/extra and comparison
+8,11,4,"15,000 ft",24.34,24.34144254336704,0.005,True,compare/extra and comparison
+8,11,4,"15,000 ft",270,270.1209370729191,0.5,True,compare/extra and comparison
+8,11,4,"15,000 ft",1.233,1.2332463228620358,0.0005,True,compare/extra and comparison
+8,11,4,"15,000 ft",13.93,13.92628953264436,0.005,True,compare/extra and comparison
+8,11,5,"16,000 ft",16000,16000.0,0.5,True,compare/extra and comparison
+8,11,5,"16,000 ft",22.84,22.83662620469481,0.005,True,compare/extra and comparison
+8,11,5,"16,000 ft",260,259.7461270101135,0.5,True,compare/extra and comparison
+8,11,5,"16,000 ft",1.239,1.2386011035660136,0.0005,True,compare/extra and comparison
+8,11,5,"16,000 ft",13.92,13.92084714848106,0.005,True,compare/extra and comparison
+8,11,6,"17,000 ft",17000,17000.0,0.5,True,compare/extra and comparison
+8,11,6,"17,000 ft",21.24,21.235610593025704,0.005,True,compare/extra and comparison
+8,11,6,"17,000 ft",249,248.8677381490677,0.5,True,compare/extra and comparison
+8,11,6,"17,000 ft",1.247,1.2472357357428356,0.0005,True,compare/extra and comparison
+8,11,6,"17,000 ft",13.92,13.920626717854276,0.005,True,compare/extra and comparison
+9,12,1,Observed,4.11,4.110067451766085,0.005,True,residual/perturb and joint/scores
+9,12,1,Observed,8.90,8.89807860641703,0.005,True,residual/perturb and joint/scores
+9,12,2,Level baseline,3.21,3.209095089017758,0.005,True,residual/perturb and joint/scores
+9,12,2,Level baseline,13.93,13.92628953264436,0.005,True,residual/perturb and joint/scores
+9,12,3,Target descends 10.50 ft,10.50,10.499734305143344,0.005,True,residual/perturb and joint/scores
+9,12,3,Target descends 10.50 ft,-1.69,-1.69025580637841,0.005,True,residual/perturb and joint/scores
+9,12,3,Target descends 10.50 ft,8.90,8.898078606407907,0.005,True,residual/perturb and joint/scores
+9,12,4,Target climbs 1.93 ft,1.93,1.9308544061811388,0.005,True,residual/perturb and joint/scores
+9,12,4,Target climbs 1.93 ft,4.11,4.110067451564504,0.005,True,residual/perturb and joint/scores
+9,12,4,Target climbs 1.93 ft,14.85,14.850957474789098,0.005,True,residual/perturb and joint/scores
+9,12,5,Observer climbs 17.76 ft,17.76,17.75850387715719,0.005,True,residual/perturb and joint/scores
+9,12,5,Observer climbs 17.76 ft,-1.50,-1.501647603705976,0.005,True,residual/perturb and joint/scores
+9,12,5,Observer climbs 17.76 ft,8.90,8.898078606459478,0.005,True,residual/perturb and joint/scores
+9,12,6,Observer descends 3.39 ft,3.39,3.3919967110208837,0.005,True,residual/perturb and joint/scores
+9,12,6,Observer descends 3.39 ft,4.11,4.110067451673032,0.005,True,residual/perturb and joint/scores
+9,12,6,Observer descends 3.39 ft,14.89,14.886724748210623,0.005,True,residual/perturb and joint/scores
+10,13,1,"Fixed line, 38 frames (primary)",13.93,13.92628953264436,0.005,True,joint/scores and residual/controls
+10,13,1,"Fixed line, 38 frames (primary)",2.88,2.8761801108994227,0.005,True,joint/scores and residual/controls
+10,13,2,"Fixed line, 20 frames",13.13,13.13083978058549,0.005,True,joint/scores and residual/controls
+10,13,2,"Fixed line, 20 frames",2.54,2.535688065254313,0.005,True,joint/scores and residual/controls
+10,13,3,"Fixed line, 10 frames",11.05,11.04839511168086,0.005,True,joint/scores and residual/controls
+10,13,3,"Fixed line, 10 frames",1.48,1.4777400967027543,0.005,True,joint/scores and residual/controls
+10,13,4,Updated from left side,7.89,7.894208064682388,0.005,True,joint/scores and residual/controls
+10,13,4,Updated from left side,1.69,1.689044230920987,0.005,True,joint/scores and residual/controls
+10,13,5,Earlier full gap plus vertical motion,8.41,8.413048876027716,0.005,True,joint/scores and residual/controls
+10,13,5,Earlier full gap plus vertical motion,1.70,1.7014805499147967,0.005,True,joint/scores and residual/controls
+11,14,1,15 frames,15,15.0,0.5,True,residual/controls
+11,14,1,15 frames,1.34,1.3423594958372125,0.005,True,residual/controls
+11,14,1,15 frames,1.07,1.0748263318795783,0.005,True,residual/controls
+11,14,1,15 frames,1.30,1.300375055232467,0.005,True,residual/controls
+11,14,1,15 frames,0.57,0.5685855652797911,0.005,True,residual/controls
+11,14,2,30 frames,30,30.0,0.5,True,residual/controls
+11,14,2,30 frames,1.69,1.689044230920987,0.005,True,residual/controls
+11,14,2,30 frames,1.70,1.7014805499147967,0.005,True,residual/controls
+11,14,2,30 frames,1.38,1.3810519834513104,0.005,True,residual/controls
+11,14,2,30 frames,0.68,0.6789401292104263,0.005,True,residual/controls
+11,14,3,45 frames,45,45.0,0.5,True,residual/controls
+11,14,3,45 frames,2.13,2.130355705681229,0.005,True,residual/controls
+11,14,3,45 frames,2.28,2.2814567660391503,0.005,True,residual/controls
+11,14,3,45 frames,1.53,1.5263845577175752,0.005,True,residual/controls
+11,14,3,45 frames,1.02,1.0196884492786316,0.005,True,residual/controls
+12,15,1,Restricted reversal,15,15.0,0.5,True,survey-pairs
+12,15,1,Restricted reversal,15,15.0,0.5,True,survey-pairs
+12,15,1,Restricted reversal,15,15.0,0.5,True,survey-pairs
+12,15,1,Restricted reversal,15,15.0,0.5,True,survey-pairs
+12,15,2,Relaxed reversal,11,11.0,0.5,True,survey-pairs
+12,15,2,Relaxed reversal,15,15.0,0.5,True,survey-pairs
+12,15,2,Relaxed reversal,11,11.0,0.5,True,survey-pairs
+12,15,2,Relaxed reversal,15,15.0,0.5,True,survey-pairs
+12,15,3,"Relaxed, both solutions converged",10,10.0,0.5,True,survey-pairs
+12,15,3,"Relaxed, both solutions converged",11,11.0,0.5,True,survey-pairs
+12,15,3,"Relaxed, both solutions converged",10,10.0,0.5,True,survey-pairs
+12,15,3,"Relaxed, both solutions converged",11,11.0,0.5,True,survey-pairs
+13,15,1,Local RMS,7.21,7.208844102848062,0.005,True,survey-pairs
+13,15,1,Local RMS,4.86,4.860278332418103,0.005,True,survey-pairs
+13,15,2,Path RMS,105.54,105.54337495866102,0.005,True,survey-pairs
+13,15,2,Path RMS,64.65,64.64753081782949,0.005,True,survey-pairs
