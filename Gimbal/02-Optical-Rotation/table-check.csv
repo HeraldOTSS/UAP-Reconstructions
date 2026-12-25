@@ -1,0 +1,81 @@
+table,page,row,number,printed,recalculated,pass
+1,3,First,1,50.22,50.21609817536728,True
+1,3,First,2,40.83,40.83191443613143,True
+1,3,First,3,717,717.0,True
+1,3,First,4,721,721.0,True
+1,3,First,5,723,723.0,True
+1,3,Second,1,41.59,41.58760637757479,True
+1,3,Second,2,24.09,24.086780275125136,True
+1,3,Second,3,812,812.0,True
+1,3,Second,4,817,817.0,True
+1,3,Second,5,824,824.0,True
+1,3,Third,1,24.09,24.086780275125136,True
+1,3,Third,2,-41.14,-41.13669606256465,True
+1,3,Third,3,867,867.0,True
+1,3,Third,4,890,890.0,True
+1,3,Third,5,924,924.0,True
+1,3,Fourth,1,-41.14,-41.13669606256465,True
+1,3,Fourth,2,-64.97,-64.97392658357037,True
+1,3,Fourth,3,979,979.0,True
+1,3,Fourth,4,982,982.0,True
+1,3,Fourth,5,985,985.0,True
+2,6,Rotated copy of the reference,1,10.56,10.560761669408812,True
+2,6,Rotated copy of the reference,2,11.35,11.345885580693627,True
+2,6,Rotated copy of the reference,3,11.33,11.332342257320448,True
+2,6,"Point, optics turn",1,14.56,14.562719054425896,True
+2,6,"Point, optics turn",2,15.63,15.629222350141326,True
+2,6,"Point, optics turn",3,16.78,16.77562876173496,True
+2,6,"Point, optics turn, no early clipping",1,14.65,14.653700439591097,True
+2,6,"Point, optics turn, no early clipping",2,15.79,15.785063125116839,True
+2,6,"Point, optics turn, no early clipping",3,17.16,17.1570024471077,True
+2,6,Ellipse and optics turn together,1,18.08,18.078448309035156,True
+2,6,Ellipse and optics turn together,2,18.75,18.746143872113333,True
+2,6,Ellipse and optics turn together,3,19.80,19.80015371833511,True
+2,6,"Point, controller supplies angle",1,20.14,20.140488733810606,True
+2,6,"Point, controller supplies angle",2,22.36,22.357190400497743,True
+2,6,"Point, controller supplies angle",3,22.27,22.272219513784027,True
+2,6,"Ellipse fixed, optics turn",1,31.84,31.84398425510109,True
+2,6,"Ellipse fixed, optics turn",2,30.71,30.70913382819546,True
+2,6,"Ellipse fixed, optics turn",3,28.65,28.65104581387965,True
+2,6,"Ellipse turns, aberrated optics fixed",1,41.21,41.21011243713223,True
+2,6,"Ellipse turns, aberrated optics fixed",2,43.32,43.320463213559016,True
+2,6,"Ellipse turns, aberrated optics fixed",3,39.76,39.75792904172763,True
+2,6,"Point, no rotation",1,50.34,50.340343327866364,True
+2,6,"Point, no rotation",2,50.83,50.82806543168655,True
+2,6,"Point, no rotation",3,46.07,46.06730969034554,True
+3,7,830–855,1,2.06,2.0584446412554565,True
+3,7,830–855,2,2.05,2.0511492241171285,True
+3,7,830–855,3,12.7,12.730910751801446,True
+3,7,830–855,4,0.6,0.5974607806239192,True
+3,7,930–975,1,1.81,1.8056318475923683,True
+3,7,930–975,2,2.03,2.0282278356852053,True
+3,7,930–975,3,15.4,15.43010248507656,True
+3,7,930–975,4,0.0,-0.006954943456264601,True
+3,7,1010–1025,1,2.00,2.00297470307714,True
+3,7,1010–1025,2,2.12,2.1223972487233973,True
+3,7,1010–1025,3,29.3,29.25137357111825,True
+3,7,1010–1025,4,0.5,0.5393339948013818,True
+4,8,Cloud patches,1,4,4.0,True
+4,8,Cloud patches,2,4,4.0,True
+4,8,Cloud patches,3,4,4.0,True
+4,8,Cloud patches,4,4,4.0,True
+4,8,Cloud patches,5,3,3.0,True
+4,8,Cloud patches,6,4,4.0,True
+4,8,Cloud patches,7,15,15.0,True
+4,8,Cloud patches,8,429,429.0,True
+4,8,Filtered cloud patches,1,4,4.0,True
+4,8,Filtered cloud patches,2,4,4.0,True
+4,8,Filtered cloud patches,3,2,2.0,True
+4,8,Filtered cloud patches,4,4,4.0,True
+4,8,Filtered cloud patches,5,1,1.0,True
+4,8,Filtered cloud patches,6,4,4.0,True
+4,8,Filtered cloud patches,7,10,10.0,True
+4,8,Filtered cloud patches,8,429,429.0,True
+4,8,Whole cloud region,1,3,3.0,True
+4,8,Whole cloud region,2,4,4.0,True
+4,8,Whole cloud region,3,3,3.0,True
+4,8,Whole cloud region,4,4,4.0,True
+4,8,Whole cloud region,5,2,2.0,True
+4,8,Whole cloud region,6,4,4.0,True
+4,8,Whole cloud region,7,25,25.0,True
+4,8,Whole cloud region,8,429,429.0,True
