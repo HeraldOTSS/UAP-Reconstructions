@@ -1,15 +1,52 @@
 """Recompute the image RMS entries of Table 2 from the Navy file and fitted parameters.
 Python 3.12. Uses SciPy labeling, explicit bilinear interpolation and separable filtering.
 OpenCV is retained only for the affine rotation of the observed template."""
-import sys,hashlib,subprocess
+import argparse, hashlib, subprocess
 import numpy as np,pandas as pd,cv2,scipy.ndimage as nd
 from scipy.signal import oaconvolve
 from scipy.fft import fft2,fftshift
 from pathlib import Path
-src=Path(sys.argv[1])
-assert hashlib.sha256(src.read_bytes()).hexdigest()=='78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd'
-g=subprocess.check_output(['ffmpeg','-v','error','-i',str(src),'-an','-fps_mode','passthrough','-pix_fmt','gray','-f','rawvideo','-'])
-assert hashlib.sha256(g).hexdigest()=='1f1d6890808908719005e46988b31deb177c9378fe0d0a0585b77e2c50145bed'
+SOURCE = '78a347be1bd12e28b26ca435d7bd30f4c746e20b34586d3ff1bd074a62e386cd'
+REFERENCE = '1f1d6890808908719005e46988b31deb177c9378fe0d0a0585b77e2c50145bed'
+ALTERNATE = 'dae77a3e166652569c4ac04276553e8c243500b73890320dda381207456ccd1f'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('video', type=Path)
+parser.add_argument('output', nargs='?', type=Path, help='Optional CSV of recomputed scores')
+parser.add_argument('--ffmpeg', default='ffmpeg', help='FFmpeg executable name or path')
+parser.add_argument('--sensitivity', action='store_true',
+                    help='Test only the known alternate decode against its separate results')
+parser.add_argument('--no-cpu-flags', action='store_true', help='Request FFmpeg -cpuflags 0')
+args = parser.parse_args()
+if not __debug__:
+    parser.error('Run with assertions enabled.')
+if not args.video.is_file():
+    parser.error(f'Video file not found: {args.video}')
+actual = hashlib.sha256(args.video.read_bytes()).hexdigest()
+if actual != SOURCE:
+    parser.error(f'WMV file mismatch. Use the original NAVAIR file.\nExpected {SOURCE}\nActual   {actual}')
+if args.output and args.output.resolve() == args.video.resolve():
+    parser.error('Choose an output path different from the source video.')
+options = ['-cpuflags', '0'] if args.no_cpu_flags else []
+try:
+    version = subprocess.check_output([args.ffmpeg, '-version']).splitlines()[0].decode(errors='replace')
+    print(version, flush=True)
+    g = subprocess.check_output([args.ffmpeg, *options, '-v', 'error', '-i', str(args.video),
+                                 '-an', '-fps_mode', 'passthrough', '-pix_fmt', 'gray',
+                                 '-f', 'rawvideo', '-'])
+except (OSError, subprocess.CalledProcessError) as exc:
+    parser.error(f'FFmpeg failed: {exc}. See REPRODUCIBILITY.md for --ffmpeg setup.')
+digest = hashlib.sha256(g).hexdigest()
+expected = ALTERNATE if args.sensitivity else REFERENCE
+if digest != expected:
+    hint = 'Unknown decode. Check the FFmpeg build and settings.'
+    if digest == ALTERNATE:
+        hint = ('Known alternate decode. For strict replay use --ffmpeg with a compatible build. '
+                'Use --sensitivity only for a separate alternate comparison.')
+    elif digest == REFERENCE:
+        hint = 'Reference decode. Omit --sensitivity for strict replay.'
+    parser.error(f'WMV verified. Decoded grayscale mismatch ({len(g)} bytes).\n'
+                 f'Expected {expected}\nActual   {digest}\n{hint} See REPRODUCIBILITY.md.')
+print('Grayscale SHA-256:', digest)
 frames=np.frombuffer(g,'u1').reshape(-1,480,640)
 params=pd.read_csv('data/parameters.csv')
 scores=pd.read_csv('data/scores.csv')
@@ -75,6 +112,19 @@ for (name,c),sel in scores.query('selected==1 and frame>=860').groupby(['model',
    v=np.sqrt(err[xx**2+yy**2<=radius**2].mean())
    records.append([name,c,i,radius,v,getattr(row,'rms'+str(radius))])
 out=pd.DataFrame(records,columns=['model','clip','frame','radius','replay','archived'])
-print(len(out),'block scores. Maximum disagreement',abs(out.replay-out.archived).max())
-if len(sys.argv)>2:out.to_csv(sys.argv[2],index=False)
-np.testing.assert_allclose(out.replay,out.archived,rtol=0,atol=1e-8)
+if len(out) != 1326:
+    raise ValueError(f'Expected 1326 scores, got {len(out)}')
+target_scores = out.archived
+if args.sensitivity:
+    print('Decoder sensitivity only. This is not a strict reference replay.')
+    other = pd.read_csv('data/decoder-comparison.csv')
+    keys = ['model', 'clip', 'frame', 'radius']
+    pd.testing.assert_frame_equal(out[keys], other[keys])
+    target_scores = other.alternate
+    delta = abs(out.replay - out.archived)
+    print('Differences from original above 1e-8:', int((delta > 1e-8).sum()),
+          'Maximum:', delta.max())
+np.testing.assert_allclose(out.replay, target_scores, rtol=0, atol=1e-8)
+print(len(out), 'block scores. Maximum disagreement', abs(out.replay - target_scores).max())
+if args.output:
+    out.to_csv(args.output, index=False)

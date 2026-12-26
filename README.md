@@ -29,6 +29,10 @@ The first two checks compare 259 numerical entries with the technical papers. Th
 
 The [original Paper One layout](https://github.com/HeraldOTSS/UAP-Reconstructions/tree/e3c28ee3febf98f7c1c38dac4438f9842854c6e1) remains available for earlier citations. Its study files now live under Gimbal/01-Kinematics.
 
+## Optical replay on Windows and Linux
+
+All 1,326 optical scores reproduced within the original tolerance on both platforms using compatible FFmpeg builds. A second verified decode changed one pooled score at the last displayed decimal while preserving the primary ranking. See [decoder versions and setup](Gimbal/02-Optical-Rotation/REPRODUCIBILITY.md) and the [sensitivity results](Gimbal/02-Optical-Rotation/AUDIT.md#decoder-sensitivity).
+
 ## Review and attribution
 
 All three entries use the same recording. Their results are dependent. Each study documents its use of Navy imagery, [Mick West’s work](https://github.com/MickWest/Gimbal-Analysis/tree/9ec689208a734d434c8cc8e9e39e4c5a96fad058), and AI assistance. Third-party materials retain their own reuse terms.

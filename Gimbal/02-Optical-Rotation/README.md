@@ -21,6 +21,10 @@ python -m pip install -r requirements.txt
 python verify.py
 ```
 
+### Direct video checks
+
+Start with the [Windows PowerShell and Linux instructions](REPRODUCIBILITY.md). They show how to select a tested FFmpeg executable without changing PATH. A correct WMV can yield different decoded frames. The [decoder comparison](AUDIT.md#decoder-sensitivity) reports the effect and the one rounding change. The default replay still requires the reference grayscale hash.
+
 For direct video checks, install FFmpeg and obtain the [NAVAIR WMV](https://www.navair.navy.mil/foia/sites/g/files/jejdrs566/files/2020-04/2%20-%20GIMBAL.wmv). Supply the file path. Both programs check the source SHA-256. A re-encoded copy will fail.
 
 ```sh

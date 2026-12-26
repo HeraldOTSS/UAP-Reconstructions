@@ -57,3 +57,22 @@ Selecting each family's lowest **reference** error across all six seeds chooses 
 - Across nine angle extractions, four supplied replay variants and an allowed two-frame alignment shift in either direction, the closest ground crossing is still 88 frames before the earliest onset and the closest air crossing 10 frames after the latest end. These margins describe the tested settings. They are not confidence limits. The replay tables were matched to West's source snapshot, and timing arithmetic was recomputed. The upstream flight solver was not independently reconstructed.
 
 The original protocol is a local file, not externally timestamped preregistration. Reference selection, windows, settings and model forms remain conditional on earlier work. No new sensor calibration or observation was obtained.
+
+## Decoder sensitivity
+
+26 December 2026 · Follow-up to the final manuscript. See [reproduction instructions and fingerprints](REPRODUCIBILITY.md).
+
+Two decodes of the verified Navy file differed at 499 of 316,723,200 grayscale samples across 235 of 1,031 frames. The alternate Windows fingerprint was reproduced on Linux. We rescored that alternate stream on Linux with the original optical parameters, angle histories and scoring windows held fixed. This isolates the effect of the changed pixels on replay. It does not test the effect of refitting the models.
+
+Of 1,326 scores, 195 differed from the archive by more than 1e-8. These scores came from five block centers (900, 950, 955, 960 and 980). The largest absolute difference was 0.006313 gray levels. The [paired scores](data/decoder-comparison.csv) give the model, clipping flag, zero-based center frame, radius in pixels, archived and alternate grayscale RMS, and absolute difference.
+
+| Selected pooled RMS, radius 13 | Reference | Alternate |
+|---|---:|---:|
+| Rotated template | 11.345886 | 11.345830 |
+| Point, clipped | 15.629222 | 15.629089 |
+| Point, unclipped | 15.785063 | 15.784939 |
+| Co-rotating ellipse, clipped | 18.746144 | 18.745986 |
+| Controller, clipped | 22.357190 | 22.357136 |
+| Rotating ellipse under fixed aberrations, clipped | 43.320463 | 43.320403 |
+
+The ordering at radius 13 was unchanged. The clipped point advantage over the co-rotating ellipse rounded to 16.63% in both runs. One pooled score crossed a two-decimal rounding boundary. The unclipped point result at radius 13 reads **15.79** for the reference and **15.78** for the alternate. The paper retains the reference values. The separate sensitivity result leaves the interpretation of the comparison unchanged.

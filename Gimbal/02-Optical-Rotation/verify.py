@@ -148,3 +148,29 @@ assert round(100*(1-byseed.loc[ix.iloc[0],'point']/byseed.loc[ix.iloc[1],['sourc
 assert turns[:,0].min()-sens.ground_frame.max()-2==88 and sens.air_frame.min()-2-turns[:,2].max()==10
 assert read('association').query("method=='rawtwo' and width==11 and tolerance==10").hits.item()==3
 print('Final sensitivity checks passed.')
+
+# Compare every alternate decoder score with the independently archived reference.
+decoder = read('decoder-comparison')
+keys = ['model', 'clip', 'frame', 'radius']
+original = read('scores').query("selected == 1 and frame >= 860 and model != 'recorded'")
+reference = original.melt(id_vars=keys[:3], value_vars=['rms10', 'rms13', 'rms15'],
+                          var_name='radius', value_name='reference')
+reference['radius'] = reference.radius.str[3:].astype(int)
+paired = reference.merge(decoder, on=keys, validate='one_to_one')
+assert len(paired) == len(reference) == len(decoder) == 1326
+np.testing.assert_allclose(paired.reference, paired.archived, atol=1e-12, rtol=0)
+difference = (paired.alternate - paired.archived).abs()
+np.testing.assert_allclose(difference, paired.abs_difference, atol=1e-12, rtol=0)
+changed = difference > 1e-8
+assert changed.sum() == 195
+assert set(paired.loc[changed, 'frame']) == {900, 950, 955, 960, 980}
+assert round(difference.max(), 6) == 0.006313
+pooled = paired.groupby(['radius', 'model', 'clip'])[['archived', 'alternate']].agg(rms)
+primary = pooled.loc[13]
+assert primary.archived.sort_values().index.equals(primary.alternate.sort_values().index)
+shift = pooled.archived.round(2) != pooled.alternate.round(2)
+assert list(pooled.index[shift]) == [(13, 'point', 0)]
+assert primary.loc[('point', 0)].round(2).tolist() == [15.79, 15.78]
+advantage = 100 * (1 - primary.loc[('point', 1)] / primary.loc[('both', 1)])
+assert (advantage.round(2) == 16.63).all()
+print('Decoder comparison passed: 195/1326 above 1e-8, primary ranking unchanged.')
