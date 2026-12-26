@@ -1,0 +1,22 @@
+Manifest verified
+Figure 1 projection drop 0.024807 degrees
+Figure 1 bank drop 0.223392 degrees
+Figure 1 additive drop 0.358155 degrees
+Four constant-elevation controls 0.2447525995573908 0.3438880518623318
+Figure 2 drop at frame 600 and end (degrees)
+ wmv_zero  observed  simple_bank  simple_sightline
+      600  0.353406     0.348985         -0.011699
+     1030  0.361205     0.365784         -0.000664
+Figure 3 at 20.02 s, end, and fraction of net drop
+ wmv_zero  slant_nm  fixed_down  bank_down
+      600    8.0504   -0.012546   0.353406
+     1030    6.9329    0.307457   0.361205
+97.8410%
+stop_climb straight wins 15 reversal wins 0
+relax straight wins 11 reversal wins 4
+Upper gap check passed
+levels mean absolute channel difference from PDF 0.47
+jet mean absolute channel difference from PDF 0.466
+timing mean absolute channel difference from PDF 0.496
+All nine viewer series match the CSVs.
+All checks passed

@@ -1,0 +1,20 @@
+{
+  "parameters": {
+    "range_nm": 24.70659568,
+    "speed_kt": 311.56042379,
+    "heading_deg": -66.01577338,
+    "elevation_deg": -2.0,
+    "layer_ft": 15000.0,
+    "cloud_kt": 17.0,
+    "cloud_from": -65.0,
+    "az_deg": -53.6,
+    "fov_deg": 0.35,
+    "roll_deg": 0.41647457,
+    "pitch_deg": 2.0,
+    "tas_ratio": 0.97437651
+  },
+  "pitch_bounds": [
+    2.0,
+    6.0
+  ]
+}
