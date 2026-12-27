@@ -1,0 +1,5 @@
+sheet_first,sheet_last,sheet_endpoint_rate,sheet_OLS_rate,min_endpoint_rate,max_endpoint_rate
+1198,1203,5.6,5.82857,4.2,7.8
+1204,1210,1.16667,1.21429,0.16667,3.16667
+1204,1211,2.71429,2.04762,1.57143,4.14286
+1198,1204,5.5,5.85714,3.5,6.5

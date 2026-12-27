@@ -1,8 +1,10 @@
 # UAP Reconstructions
 
-Two technical studies and a plain-language paper examine the Navy’s Gimbal infrared recording. For an introduction to the debate over distance, start with [the four-page range argument](Gimbal/03-Range-Argument/audit/papers/Gimbal-Range-Argument.pdf).
+This repository examines apparent motion in two infrared recordings. See [Gimbal](#gimbal) and [PR051](#pr051). Each has its own verification instructions.
 
 ## Gimbal
+
+Two technical studies and a plain-language paper examine the Navy’s Gimbal infrared recording. For an introduction to the debate over distance, start with [the four-page range argument](Gimbal/03-Range-Argument/audit/papers/Gimbal-Range-Argument.pdf).
 
 | Study | Question | Paper | Data and methods |
 |---|---|---|---|
@@ -16,7 +18,7 @@ Two technical studies and a plain-language paper examine the Navy’s Gimbal inf
 
 **Range argument.** A simulated distant flight reproduces the apparent drop. In the nearby replay, the panorama has already made 98% of its drop while the source is still farther away than at the start. This challenges the explanation based on closing alone at a fixed height difference.
 
-## Check all three entries
+### Check all three Gimbal entries
 
 From the repository root, use Python 3.12 in a fresh virtual environment with assertions enabled.
 
@@ -29,12 +31,20 @@ The first two checks compare 259 numerical entries with the technical papers. Th
 
 The [original Paper One layout](https://github.com/HeraldOTSS/UAP-Reconstructions/tree/e3c28ee3febf98f7c1c38dac4438f9842854c6e1) remains available for earlier citations. Its study files now live under Gimbal/01-Kinematics.
 
-## Optical replay on Windows and Linux
+### Optical replay on Windows and Linux
 
 All 1,326 optical scores reproduced within the original tolerance on both platforms using compatible FFmpeg builds. A second verified decode changed one pooled score at the last displayed decimal while preserving the primary ranking. See [decoder versions and setup](Gimbal/02-Optical-Rotation/REPRODUCIBILITY.md) and the [sensitivity results](Gimbal/02-Optical-Rotation/AUDIT.md#decoder-sensitivity).
 
-## Review and attribution
+### Gimbal review and attribution
 
 All three entries use the same recording. Their results are dependent. Each study documents its use of Navy imagery, [Mick West’s work](https://github.com/MickWest/Gimbal-Analysis/tree/9ec689208a734d434c8cc8e9e39e4c5a96fad058), and AI assistance. Third-party materials retain their own reuse terms.
 
 For a reproducibility issue, include the commit, study, table or frame, frame numbering convention, software versions and the expected and observed values.
+
+## PR051
+
+[Does the 2021 Syria video require instantaneous acceleration?](PR051/PR051-Paper.pdf)
+
+A moving-camera reconstruction tests whether an object traveling at constant velocity can produce the apparent departure. The models reproduce the broad shift but miss individual streak positions.
+
+[Watch the reconstruction](PR051/PR051-Reconstruction.mp4?raw=true) · [Browse the audit](PR051/audit/) · [Verification instructions](PR051/)
