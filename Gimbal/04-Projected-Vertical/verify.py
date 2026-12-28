@@ -20,7 +20,7 @@ def replay(dest):
     shutil.copytree(root/'replay',dest)
     for path in dest.rglob('*.csv.xz'):
         path.with_suffix('').write_bytes(lzma.decompress(path.read_bytes()))
-    for sub,script in [('gimbal','score'),('gimbal','pan'),('controls','compare'),('controls','sea')]:
+    for sub,script in [('gimbal','score'),('gimbal','paired'),('gimbal','pan'),('controls','compare'),('controls','sea')]:
         with (dest/(script+'.log')).open('w') as log:
             subprocess.run([sys.executable,script+'.py'],cwd=dest/sub,check=True,stdout=log,
                            env=dict(os.environ,OPENBLAS_NUM_THREADS='1'))
@@ -49,6 +49,15 @@ def replay(dest):
            [1.512,1.513,1.510,1.507,1.538]])
     blocks=g('blocks').query("kind=='omitted'")
     assert len(blocks)==38 and (blocks.Projected<blocks.Horizon).all()
+    advantage=blocks.Additive-blocks.Projected
+    close([advantage.min(),advantage.max()],[.029,.045])
+    inside=g('blocks').query("length==100 and kind=='inside'")
+    assert inside.loc[inside.Projected<inside.Additive,'start'].tolist()==list(range(100,900,100))
+    paired=g('comparison')
+    common=paired.query("sample=='common' and step>0")
+    assert common.pairs.tolist()==[202]*3 and common.matches.tolist()==[2141]*3
+    close(common.percent,[.62,1.83,3.88],.00501)
+    close(r.loc['All',['maeProjected','maeAdditive']].to_numpy(dtype=float),[1.296,1.331])
     assert len(g('patches'))==1588
     for name,row in zip(['projection','horizon','additive','bank','level'],
         [[.033,.025,.016],[.055,.048,.020],[.352,.358,.098],[.229,.223,.075],[-1.086,-1.585,.193]]):
@@ -60,6 +69,7 @@ def replay(dest):
     assert (q.pairs==166).all() and (q.points==33014).all()
     close(q[models].values,[[2.41246,2.41234,2.43868,2.43762,2.41705],
                             [2.34605,2.34608,2.37784,2.37632,2.34437]],.0000051)
+    close(100*(1-q.Projected/q.Additive),[1.08,1.34],.00501)
     for name,row in [('sea_raw',[2.29,6.74,7.37,10.35,10.24,3.76]),
                      ('sea_trial',[.51,6.74,7.37,10.35,10.24,3.76])]:
         sea=c(name).query('948<=frame<1028')
@@ -79,7 +89,7 @@ def replay(dest):
     expected=columns(g,c,c('motion'),measured)
     assert len(doc.tables)==len(expected)
     n=0
-    for table,values,page in zip(doc.tables,expected,[2,3,4,5]):
+    for table,values,page in zip(doc.tables,expected,[2,3,4,5,6]):
         actual=[[cell.text.replace('−','-') for cell in row.cells[1:]] for row in table.rows[1:]]
         assert values==actual,(values,actual)
         text=pdf[page].get_text().replace('−','-')
