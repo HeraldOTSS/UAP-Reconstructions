@@ -4,7 +4,7 @@ This repository examines apparent motion in infrared recordings. See [Gimbal](#g
 
 ## Gimbal
 
-Three technical studies and a plain-language paper examine the Navy’s Gimbal infrared recording. For an introduction to the debate over distance, start with [the four-page range argument](Gimbal/03-Range-Argument/audit/papers/Gimbal-Range-Argument.pdf).
+Four technical studies and a plain-language paper examine the Navy’s Gimbal infrared recording. For an introduction to the debate over distance, start with [the four-page range argument](Gimbal/03-Range-Argument/audit/papers/Gimbal-Range-Argument.pdf).
 
 | Study | Question | Paper | Data and methods |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Three technical studies and a plain-language paper examine the Navy’s Gimbal i
 | 02 · Optical rotation | Does the image turn establish physical rotation or coincide with a modeled reversal? | [PDF](Gimbal/02-Optical-Rotation/paper/Gimbal-rotation-manuscript.pdf) · [Word](Gimbal/02-Optical-Rotation/paper/Gimbal-rotation-manuscript.docx) | [Verify 4 tables](Gimbal/02-Optical-Rotation/) · [Audit](Gimbal/02-Optical-Rotation/AUDIT.md) |
 | 03 · Range argument | Does the curved panorama prove the object was nearby? | [PDF](Gimbal/03-Range-Argument/audit/papers/Gimbal-Range-Argument.pdf) · [Word](Gimbal/03-Range-Argument/Gimbal-Range-Argument.docx) | [Explore three charts](Gimbal/03-Range-Argument/) · [Audit ZIP](Gimbal/03-Range-Argument/Gimbal-Range-Audit.zip?raw=true) |
 | 04 · Projected vertical | Which way is up when the fighter banks and the camera looks sideways? | [PDF](Gimbal/04-Projected-Vertical/paper/Projected-Vertical.pdf) · [Word](Gimbal/04-Projected-Vertical/paper/Projected-Vertical.docx) | [Verify 5 tables](Gimbal/04-Projected-Vertical/) · [Origins and scope](Gimbal/04-Projected-Vertical/SOURCES.md) |
+| 05 · Apparent size | Does the infrared patch grow when the reconstructed paths predict closure? | [Paper](Gimbal/05-Apparent-Size/paper/Gimbal-Apparent-Size-R4.pdf) · [Supplement](Gimbal/05-Apparent-Size/paper/Gimbal-Technical-Supplement-R4.pdf) | [Verify measurements and models](Gimbal/05-Apparent-Size/) |
 
 **Kinematics.** The measured separation grows by 8.90 pixels in 121 frames. The inferred motion depends on which cloud features serve as references. The study compares the same flight geometry against several choices of reference.
 
@@ -20,8 +21,9 @@ Three technical studies and a plain-language paper examine the Navy’s Gimbal i
 **Range argument.** A simulated distant flight reproduces the apparent drop. In the nearby replay, the panorama has already made 98% of its drop while the source is still farther away than at the start. This challenges the explanation based on closing alone at a fixed height difference.
 
 **Projected vertical.** Two orientation rules predict Gimbal cloud motion almost equally well. Both leave less apparent drop than the additive correction. Comparisons with GoFast and PR069 expose unresolved errors in opposite directions.
+**Apparent size.** Late in the recording, measured area grows by 0.63%. A fixed outline predicts 23.29% growth on the published 8 NM path and 2.54% on the 24.7 NM path. Changing the optical assumptions can reverse the ranking over a longer interval.
 
-### Check all four Gimbal entries
+### Check all five Gimbal entries
 
 From the repository root, use Python 3.12 in a fresh virtual environment with assertions enabled.
 
@@ -30,7 +32,7 @@ python -m pip install -r Gimbal/01-Kinematics/requirements.txt -r Gimbal/03-Rang
 python verify.py
 ```
 
-The first two checks compare 259 numerical entries with the technical papers. The third checks the leveling and timing calculations, saved model outputs, charts and viewer data. The fourth recomputes the projected vertical comparisons from saved measurements in Gimbal, GoFast and PR069. These checks do not rerun every simulation. For measurements from the original video, follow the [rotation study instructions](Gimbal/02-Optical-Rotation/README.md) for additional dependencies and FFmpeg.
+The first two checks compare 259 numerical entries with the technical papers. The third checks the leveling and timing calculations, saved model outputs, charts and viewer data. The fourth recomputes the projected vertical comparisons from saved measurements in Gimbal, GoFast and PR069. The fifth checks ten archives and recalculates the principal apparent-size comparisons. These checks do not rerun every simulation. For measurements from the original video, follow the [rotation study instructions](Gimbal/02-Optical-Rotation/README.md) for additional dependencies and FFmpeg.
 
 The [original Paper One layout](https://github.com/HeraldOTSS/UAP-Reconstructions/tree/e3c28ee3febf98f7c1c38dac4438f9842854c6e1) remains available for earlier citations. Its study files now live under Gimbal/01-Kinematics.
 
@@ -40,7 +42,7 @@ All 1,326 optical scores reproduced within the original tolerance on both platfo
 
 ### Gimbal review and attribution
 
-All four entries use the same recording. Their results are dependent. Each study documents its use of Navy imagery, [Mick West’s work](https://github.com/MickWest/Gimbal-Analysis/tree/9ec689208a734d434c8cc8e9e39e4c5a96fad058), and AI assistance. Third-party materials retain their own reuse terms.
+All five entries use the same recording. Their results are dependent. Each study documents its use of Navy imagery, [Mick West’s work](https://github.com/MickWest/Gimbal-Analysis/tree/9ec689208a734d434c8cc8e9e39e4c5a96fad058), and AI assistance. Third-party materials retain their own reuse terms.
 
 For a reproducibility issue, include the commit, study, table or frame, frame numbering convention, software versions and the expected and observed values.
 
